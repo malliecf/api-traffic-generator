@@ -2,7 +2,7 @@
 
 External synthetic traffic generator for the **api123.matthieuallie.net** widgets API.
 
-## Why external?
+## Why external ?
 
 Requests made from inside Cloudflare Workers to a hostname on the same zone are
 dispatched internally: they hit the backend but never appear in the zone's
